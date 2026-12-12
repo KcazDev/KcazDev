@@ -19,7 +19,7 @@
 
 ## Tools I use
 
-**Languages:** Python · JavaScript · C# · HTML/CSS · SQL
-**AI / ML:** NLP · retrieval-augmented generation · LLM APIs · neural networks · computer vision
-**Web:** Node.js · Express · MySQL
-**Games & media:** Unity · Unreal Engine · motion capture (Rokoko)
+- **Languages:** Python · JavaScript · C# · HTML/CSS · SQL
+- **AI / ML:** NLP · retrieval-augmented generation · LLM APIs · neural networks · computer vision
+- **Web:** Node.js · Express · MySQL
+- **Games & media:** Unity · Unreal Engine · motion capture (Rokoko)
